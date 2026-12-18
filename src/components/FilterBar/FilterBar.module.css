@@ -1,0 +1,122 @@
+.filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search {
+  flex: 1 1 220px;
+  min-width: 0;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-secondary);
+}
+
+.search span {
+  font-size: 23px;
+}
+
+.search input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.search input:focus-visible {
+  outline: none;
+}
+
+.filters select {
+  height: 43px;
+  min-width: 125px;
+  padding: 0 10px;
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+/* Лабораторная работа №10: поля диапазона сумм */
+.amountFilters {
+  min-height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 0 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--bg-input);
+  color: var(--text-secondary);
+  font-size: 11px;
+}
+
+.amountFilters input {
+  width: 65px;
+  height: 30px;
+  padding: 0 6px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  outline: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 11px;
+}
+
+.amountFilters input:focus {
+  border-color: var(--accent);
+}
+
+.amountFilters input::placeholder {
+  color: var(--text-secondary);
+}
+
+.rangeSeparator {
+  color: var(--text-secondary);
+}
+
+.reset {
+  height: 43px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 11px;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.reset:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+@media (max-width: 480px) {
+  .filters select {
+    flex: 1 1 40%;
+    min-width: 0;
+  }
+
+  .amountFilters {
+    flex: 1 1 100%;
+    justify-content: center;
+  }
+
+  .amountFilters input {
+    flex: 1;
+    max-width: 100px;
+  }
+}

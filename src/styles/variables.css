@@ -1,0 +1,37 @@
+:root {
+  /* Основные цвета */
+  --bg-primary: #111315;
+  --bg-secondary: #191c1f;
+  --bg-card: #1e2226;
+  --bg-card-hover: #252a2f;
+  --bg-input: #171a1d;
+
+  /* Акцентные цвета */
+  --accent: #b6e36a;
+  --accent-hover: #a4d454;
+
+  /* Доходы и расходы */
+  --income: #70d6a0;
+  --expense: #f07878;
+  --planned: #e8bb67;
+
+  /* Текст */
+  --text-primary: #f1f3f4;
+  --text-secondary: #a0a6ad;
+  --text-muted: #70777f;
+
+  /* Границы */
+  --border: #2d3237;
+
+  /* Размеры */
+  --sidebar-width: 250px;
+  --header-height: 76px;
+
+  /* Скругления */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+
+  /* Тени */
+  --shadow-card: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
